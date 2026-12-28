@@ -270,3 +270,6 @@ tye.yaml
 /tye.cadengine.yaml
 !build/docker/ocrservice-base/deps/*.dll
 !Libs/**/*
+
+# Local settings with secrets
+.env
