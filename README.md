@@ -73,3 +73,9 @@ Fill the [mapping workbooks](docs/mapping-workbooks.md), then check the settings
 ```powershell
 .\QF.BySoft.Integration.exe --check-settings
 ```
+
+## Disclaimer
+
+Shared as an open-source contribution under the [BSD 3-Clause licence](LICENSE), as is and without warranty of any kind. Things can change without notice. Bystronic, BySoft, QuotationFactory and other product names are trademarks of their respective owners; naming them implies no affiliation or endorsement. Everything here is generic and contains no customer-specific information.
+
+For customer-specific requests, contact [Sheet Metal Connect](https://sheetmetalconnect.com/contact).
